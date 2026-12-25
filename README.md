@@ -100,13 +100,8 @@ The experiment is proposed, not executed.
 
 ```text
 beauty-ecommerce-analytics/
-├── notebooks/
-│   ├── data_audit.ipynb
-│   └── analysis.ipynb
-├── sql/                    # SQL queries, if extracted into standalone files
-├── figures/                # Selected analytical visualizations
-├── data/
-│   └── README.md           # Source data and placement instructions
+├── 01_data_audit.ipynb
+├── 02_customer_journey.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -116,8 +111,8 @@ beauty-ecommerce-analytics/
 
 1. Clone the repository.
 2. Create a Python virtual environment and install the dependencies from `requirements.txt`.
-3. Obtain the five monthly source CSVs and place them in the documented data directory.
-4. Run the data audit notebook, then the analysis notebook.
+3. Download the five monthly CSVs from [eCommerce Events History in Cosmetics Shop](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop) on Kaggle and place them in a folder named `monthly_data` in the project root.
+4. Run `01_data_audit.ipynb` from top to bottom, close it, then run `02_customer_journey.ipynb`.
 
 ## Limitations & Future Work
 
@@ -126,7 +121,7 @@ beauty-ecommerce-analytics/
 - Missing event identifiers and product metadata constrain analytical precision.
 - A future randomized experiment could validate the re-engagement strategy at the customer level.
 
-## Preview
+## Case Study
 
 <!-- Add one existing conversion timing chart here after verifying its relative path. -->
 
