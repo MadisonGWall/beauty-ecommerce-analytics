@@ -1,0 +1,13 @@
+# Data (too large for GitHub; see README for the source)
+monthly_data/
+*.csv
+*.duckdb
+*.duckdb.wal
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
